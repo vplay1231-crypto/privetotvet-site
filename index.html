@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PrivetOtvet — веб-сервис покупки и настройки персонального ИИ-бота, который общается в мессенджерах за вас 24/7.">
+  <title>PrivetOtvet — ИИ-бот, который общается за тебя</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="PrivetOtvet — на главную">
+        <span class="logo__badge">PO</span>
+        <span class="logo__text">Privet<span>Otvet</span></span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#features" class="nav__link">Возможности</a></li>
+          <li><a href="#how-it-works" class="nav__link">Как работает</a></li>
+          <li><a href="#demo" class="nav__link">Демо</a></li>
+          <li><a href="#pricing" class="nav__link">Тарифы</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#orders" class="nav__link">Мои заявки</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="btn btn--primary btn--sm" data-open-modal data-tariff="Про">
+          Купить бота
+        </button>
+        <button type="button" class="burger" id="burger-btn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный экран (Hero) -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__pill">Новое поколение цифровых ассистентов</div>
+          <h1 class="hero__title">ИИ-бот, который общается <span>за тебя</span> 24/7</h1>
+          <p class="hero__subtitle">
+            Подключите персонального нейросетевого ассистента PrivetOtvet к Telegram, WhatsApp или ВКонтакте.
+            Бот изучит ваш стиль речи, ответит на рутинные сообщения и передаст только действительно важное.
+          </p>
+          <div class="hero__buttons">
+            <button type="button" class="btn btn--primary btn--lg" data-open-modal data-tariff="Про">
+              Заказать ИИ-бота
+            </button>
+            <a href="#demo" class="btn btn--outline btn--lg">Попробовать демо</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat-item">
+              <strong>&lt; 2 сек</strong>
+              <span>среднее время ответа</span>
+            </div>
+            <div class="stat-item">
+              <strong>98%</strong>
+              <span>точность стиля речи</span>
+            </div>
+            <div class="stat-item">
+              <strong>24/7</strong>
+              <span>работа без выходных</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-label="Пример диалога ИИ-бота">
+          <div class="chat-preview">
+            <div class="chat-preview__header">
+              <div class="chat-preview__avatar">PO</div>
+              <div>
+                <div class="chat-preview__name">PrivetOtvet Ассистент</div>
+                <div class="chat-preview__status">● В сети · Автоответ активен</div>
+              </div>
+            </div>
+            <div class="chat-preview__body">
+              <div class="msg msg--in">
+                <p>Привет! Ты сегодня успеешь скинуть презентацию до 18:00?</p>
+                <span>14:21</span>
+              </div>
+              <div class="msg msg--out">
+                <p>Привет! Да, всё по плану — отправлю файл ближе к 17:30. Если срочно, напиши, переведу на Ивана лично.</p>
+                <span>14:21 · Ответил PrivetOtvet</span>
+              </div>
+              <div class="msg msg--in">
+                <p>Супер, спасибо! Жду тогда к вечеру 👍</p>
+                <span>14:22</span>
+              </div>
+            </div>
+            <div class="chat-preview__footer">
+              <span>Стиль: <strong>Дружеский</strong></span>
+              <span>Мессенджер: <strong>Telegram</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Возможности -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Преимущества</span>
+          <h2 class="section__title">Почему выбирают PrivetOtvet</h2>
+          <p class="section__desc">
+            Бот не звучит как шаблонный автоответчик — он учитывает контекст переписки и вашу манеру общения.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card feature-card">
+            <div class="feature-card__icon">💬</div>
+            <h3>Ваш стиль общения</h3>
+            <p>Настройка тональности: деловой, дружеский или краткий. Бот использует привычные вам формулировки и обращения.</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__icon">⚡</div>
+            <h3>Мгновенные ответы 24/7</h3>
+            <p>Клиенты, коллеги и знакомые получают ответ за 1–2 секунды даже ночью, в отпуске или на совещании.</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__icon">🔗</div>
+            <h3>Популярные мессенджеры</h3>
+            <p>Подключение к Telegram, WhatsApp и ВКонтакте через безопасные токены без передачи пароля от аккаунта.</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__icon">🎯</div>
+            <h3>Умный фильтр важности</h3>
+            <p>Срочные вопросы и нестандартные ситуации бот сразу помечает уведомлением и передаёт вам.</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__icon">🔒</div>
+            <h3>Защита данных и ФЗ-152</h3>
+            <p>Переписки не передаются третьим лицам и не используются для публичного обучения моделей.</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__icon">⚙️</div>
+            <h3>Запуск за 5 минут</h3>
+            <p>Не нужно уметь программировать: выбираете тариф, задаёте правила и включаете бота в один клик.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как это работает -->
+    <section class="section section--alt" id="how-it-works">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Процесс подключения</span>
+          <h2 class="section__title">Как начать работу за 4 шага</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-card__num">01</div>
+            <h3>Выбор тарифа</h3>
+            <p>Определите нужное количество мессенджеров и объём сообщений в месяц.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-card__num">02</div>
+            <h3>Настройка стиля</h3>
+            <p>Укажите роль бота, ключевые ответы, график работы и исключения для контактов.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-card__num">03</div>
+            <h3>Подключение</h3>
+            <p>Привяжите Telegram, WhatsApp или VK по пошаговой инструкции за пару минут.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-card__num">04</div>
+            <h3>Автопилот</h3>
+            <p>Бот начинает вести переписки за вас и присылает краткие сводки в конце дня.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Интерактивное демо -->
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Интерактивный тест</span>
+          <h2 class="section__title">Проверьте, как отвечает ИИ-бот</h2>
+          <p class="section__desc">
+            Выберите стиль речи и отправьте любое сообщение, чтобы оценить работу ассистента PrivetOtvet прямо сейчас.
+          </p>
+        </div>
+
+        <div class="demo-box">
+          <div class="demo-box__controls">
+            <span class="demo-box__label">Стиль ответа:</span>
+            <div class="style-switcher" role="group" aria-label="Выбор стиля общения">
+              <button type="button" class="style-btn is-active" data-style="friendly">Дружеский</button>
+              <button type="button" class="style-btn" data-style="business">Деловой</button>
+              <button type="button" class="style-btn" data-style="short">Краткий</button>
+            </div>
+          </div>
+
+          <div class="demo-chat" id="demo-chat" aria-live="polite">
+            <div class="msg msg--out">
+              <p>Привет! Я демо-версия PrivetOtvet. Напиши мне вопрос или нажми на одну из подсказок ниже — покажу, как я общаюсь!</p>
+              <span>PrivetOtvet · Дружеский стиль</span>
+            </div>
+          </div>
+
+          <div class="demo-prompts">
+            <button type="button" class="prompt-chip" data-prompt="Привет! Ты сейчас свободен?">Привет! Ты сейчас свободен?</button>
+            <button type="button" class="prompt-chip" data-prompt="Сколько стоят твои услуги?">Сколько стоят твои услуги?</button>
+            <button type="button" class="prompt-chip" data-prompt="Давай созвонимся завтра в 15:00">Давай созвонимся завтра в 15:00</button>
+          </div>
+
+          <form class="demo-form" id="demo-form" novalidate>
+            <label for="demo-input" class="sr-only">Введите сообщение для бота</label>
+            <input type="text" id="demo-input" class="demo-form__input" placeholder="Напишите сообщение боту..." autocomplete="off">
+            <button type="submit" class="btn btn--primary">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Тарифы -->
+    <section class="section section--alt" id="pricing">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Стоимость</span>
+          <h2 class="section__title">Тарифы на покупку ИИ-бота</h2>
+          <p class="section__desc">Прозрачные условия без скрытых платежей. Вы можете сменить тариф в любой момент.</p>
+
+          <div class="billing-toggle" role="group" aria-label="Период оплаты">
+            <button type="button" class="billing-toggle__btn is-active" data-period="month">Помесячно</button>
+            <button type="button" class="billing-toggle__btn" data-period="year">На год <span class="badge-save">−20%</span></button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="card pricing-card">
+            <div class="pricing-card__name">Старт</div>
+            <p class="pricing-card__desc">Для личных переписок и базовой автоматизации</p>
+            <div class="pricing-card__price">
+              <span class="price-value" data-month="990" data-year="790">990</span>
+              <span class="price-unit">₽ / мес</span>
+            </div>
+            <ul class="pricing-card__list">
+              <li>1 мессенджер (Telegram или VK)</li>
+              <li>До 1 000 сообщений в месяц</li>
+              <li>3 готовых стиля общения</li>
+              <li>Базовый фильтр важных контактов</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-open-modal data-tariff="Старт">
+              Выбрать «Старт»
+            </button>
+          </article>
+
+          <article class="card pricing-card pricing-card--featured">
+            <div class="pricing-card__tag">Популярный выбор</div>
+            <div class="pricing-card__name">Про</div>
+            <p class="pricing-card__desc">Для фрилансеров, специалистов и активного общения</p>
+            <div class="pricing-card__price">
+              <span class="price-value" data-month="2490" data-year="1990">2 490</span>
+              <span class="price-unit">₽ / мес</span>
+            </div>
+            <ul class="pricing-card__list">
+              <li>До 3 мессенджеров (Telegram, WhatsApp, VK)</li>
+              <li>До 10 000 сообщений в месяц</li>
+              <li>Обучение на ваших примерах переписок</li>
+              <li>Ежедневные сводки и расписание работы</li>
+              <li>Приоритетная техподдержка</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--full" data-open-modal data-tariff="Про">
+              Выбрать «Про»
+            </button>
+          </article>
+
+          <article class="card pricing-card">
+            <div class="pricing-card__name">Бизнес</div>
+            <p class="pricing-card__desc">Для малого бизнеса, продаж и клиентской поддержки</p>
+            <div class="pricing-card__price">
+              <span class="price-value" data-month="5990" data-year="4790">5 990</span>
+              <span class="price-unit">₽ / мес</span>
+            </div>
+            <ul class="pricing-card__list">
+              <li>Безлимит мессенджеров и аккаунтов</li>
+              <li>Безлимит сообщений</li>
+              <li>Загрузка базы знаний и прайс-листов</li>
+              <li>Передача заявок менеджеру и аналитика</li>
+              <li>Персональная настройка под ключ</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-open-modal data-tariff="Бизнес">
+              Выбрать «Бизнес»
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Отзывы клиентов</span>
+          <h2 class="section__title">Что говорят пользователи</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="card review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">
+              «Подключил PrivetOtvet к рабочему Telegram. Теперь клиенты получают ответы по ценам и свободным слотам даже ночью, а я утром вижу только готовые заявки.»
+            </p>
+            <div class="review-card__author">
+              <strong>Алексей М.</strong>
+              <span>Веб-дизайнер, тариф «Про»</span>
+            </div>
+          </article>
+
+          <article class="card review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">
+              «Очень понравилось, что можно настроить дружеский стиль. Знакомые даже не сразу поняли, что на типовые вопросы в чате отвечает бот, пока я на учёбе.»
+            </p>
+            <div class="review-card__author">
+              <strong>Дарья К.</strong>
+              <span>Студентка и SMM-специалист, тариф «Старт»</span>
+            </div>
+          </article>
+
+          <article class="card review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">
+              «Внедрили в небольшой онлайн-магазин для ответов в WhatsApp и VK. Время реакции сократилось с 40 минут до 2 секунд, конверсия в заказ выросла.»
+            </p>
+            <div class="review-card__author">
+              <strong>Дмитрий С.</strong>
+              <span>Владелец магазина, тариф «Бизнес»</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <span class="section__eyebrow">Вопросы и ответы</span>
+          <h2 class="section__title">Частые вопросы</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-item__btn" aria-expanded="true">
+              <span>Поймут ли собеседники, что им отвечает ИИ-бот?</span>
+              <span class="faq-item__icon">+</span>
+            </button>
+            <div class="faq-item__content">
+              <p>Бот подстраивается под выбранную тональность и ваши примеры фраз, учитывает контекст последних сообщений и делает естественную паузу перед отправкой.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__btn" aria-expanded="false">
+              <span>Насколько безопасно подключать свой мессенджер?</span>
+              <span class="faq-item__icon">+</span>
+            </button>
+            <div class="faq-item__content">
+              <p>Подключение выполняется через официальные API и защищённые токены доступа. Все данные шифруются и обрабатываются в соответствии с ФЗ-152.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__btn" aria-expanded="false">
+              <span>Можно ли временно отключить бота для отдельных контактов?</span>
+              <span class="faq-item__icon">+</span>
+            </button>
+            <div class="faq-item__content">
+              <p>Да, вы можете добавить нужных людей в список исключений или полностью ставить автоответ на паузу одной кнопкой.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__btn" aria-expanded="false">
+              <span>Сколько времени занимает настройка после покупки?</span>
+              <span class="faq-item__icon">+</span>
+            </button>
+            <div class="faq-item__content">
+              <p>В среднем от 5 до 10 минут. После оформления заявки на почту приходит доступ и простая пошаговая инструкция.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Мои заявки (LocalStorage) -->
+    <section class="section" id="orders">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <span class="section__eyebrow">Личный раздел</span>
+          <h2 class="section__title">Мои оформленные заявки</h2>
+          <p class="section__desc">
+            Оформленные заказы сохраняются локально в браузере (localStorage) — вы можете просмотреть или отменить их.
+          </p>
+        </div>
+
+        <div id="orders-container" class="orders-list">
+          <p class="orders-empty">Пока нет оформленных заявок. Выберите тариф и нажмите «Купить бота».</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo logo--light">
+          <span class="logo__badge">PO</span>
+          <span class="logo__text">Privet<span>Otvet</span></span>
+        </a>
+        <p class="footer__copy">Сервис покупки и настройки персональных ИИ-ботов для общения.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#features">Возможности</a>
+        <a href="#demo">Демо</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer__meta">
+        <p>© 2026 PrivetOtvet. Все права защищены.</p>
+        <p>Курсовой проект · Прокофьев И.А. · АНО ПОО «КЭПиИТ»</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно заказа -->
+  <div class="modal" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть окно">&times;</button>
+
+      <div id="order-form-view">
+        <h2 class="modal__title" id="modal-title">Оформление заказа ИИ-бота</h2>
+        <p class="modal__subtitle">Заполните данные — мы подготовим и подключим вашего бота в течение 10 минут.</p>
+
+        <form id="order-form" novalidate>
+          <div class="form-group">
+            <label for="order-tariff">Выбранный тариф</label>
+            <select id="order-tariff" name="tariff">
+              <option value="Старт">Старт — 990 ₽/мес</option>
+              <option value="Про" selected>Про — 2 490 ₽/мес</option>
+              <option value="Бизнес">Бизнес — 5 990 ₽/мес</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="order-name">Ваше имя *</label>
+            <input type="text" id="order-name" name="name" placeholder="Например, Иван">
+            <span class="form-error" id="error-name" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="order-email">Электронная почта *</label>
+            <input type="email" id="order-email" name="email" placeholder="ivan@example.com">
+            <span class="form-error" id="error-email" role="alert"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="order-messenger">Мессенджер</label>
+              <select id="order-messenger" name="messenger">
+                <option value="Telegram">Telegram</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="ВКонтакте">ВКонтакте</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="order-contact">Никнейм или телефон *</label>
+              <input type="text" id="order-contact" name="contact" placeholder="@username или +7...">
+              <span class="form-error" id="error-contact" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group form-group--checkbox">
+            <label class="checkbox-label">
+              <input type="checkbox" id="order-consent" name="consent">
+              <span>Согласен с обработкой персональных данных (ФЗ-152)</span>
+            </label>
+            <span class="form-error" id="error-consent" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full btn--lg">Оформить заказ</button>
+        </form>
+      </div>
+
+      <div id="order-success-view" class="order-success" hidden>
+        <div class="order-success__icon">✓</div>
+        <h3>Заявка успешно оформлена!</h3>
+        <p id="order-success-text"></p>
+        <button type="button" class="btn btn--primary btn--full" data-close-modal>Отлично, закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
